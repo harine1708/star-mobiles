@@ -1,0 +1,18 @@
+html>
+    <head>
+        <title>LOGIN PAGE</title>
+        <h2>Login to star mobiles</h2>
+
+        <div class="login form">
+            <form>
+                <label>username:</label>
+                <input type="text" name="username"required>
+
+                <label>password:</label>
+                <input type="password" name="password"required>
+                <button type="submit">login</button>
+            <a href="1.html"><button>clear</button></a>
+            </form>
+        </div>
+    </head>
+</html>
